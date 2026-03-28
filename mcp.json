@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mcp-snap7": {
+      "command": "mcp-snap7",
+      "env": {}
+    }
+  }
+}
